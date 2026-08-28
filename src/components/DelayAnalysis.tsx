@@ -108,7 +108,7 @@ export function DelayAnalysis() {
           </select>
         </label>
         <label className="field">
-          <span>Styrtid (målddatum)</span>
+          <span>Styrtid (måldatum)</span>
           <input
             type="date"
             value={targetDate}

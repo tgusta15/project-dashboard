@@ -68,7 +68,11 @@ function findLongestChain(
     if (memo.has(lineId)) return memo.get(lineId)!;
     const node = nodes.get(lineId);
     if (!node) return [];
-    if (visiting.has(lineId)) return [node]; // guard against cycles
+    if (visiting.has(lineId)) {
+      // Guard against cycles: don't cache this partial result, since it depends
+      // on which ancestor triggered the cycle and isn't a valid final answer.
+      return [node];
+    }
     visiting.add(lineId);
 
     let best: DependencyNode[] = [];
