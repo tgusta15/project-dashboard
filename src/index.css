@@ -1,0 +1,29 @@
+:root {
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font: 16px/1.5 var(--sans);
+  background: var(--bg, #f4f5f7);
+  color: var(--text, #1a1a1a);
+}
+
+button {
+  font: inherit;
+}
+
+table {
+  border-collapse: collapse;
+}
